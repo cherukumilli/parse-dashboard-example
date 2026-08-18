@@ -1,3 +1,5 @@
+
+
 # parse-dashboard-example
 
 Example project using the [parse-dashboard](https://github.com/ParsePlatform/parse-dashboard) module on Express.
@@ -100,7 +102,7 @@ A detailed tutorial is available here:
 1. Create a project in the [Google Cloud Platform Console](https://console.cloud.google.com/).
 1. [Enable billing](https://console.cloud.google.com/project/_/settings) for your project.
 1. Install the [Google Cloud SDK](https://cloud.google.com/sdk/).
-1. Modify `app.yaml` to update your environment variables.
+1. Modify `app.yaml` to update your environment variables, including `SERVER_URL`.
 1. Delete `Dockerfile`
 1. Deploy it with `gcloud preview app deploy`
 
